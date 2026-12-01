@@ -17,6 +17,39 @@ export type VoicePeriodGroup = {
 };
 
 export const VOICES: Voice[] = [
+  // --- 2026年11月 ---
+  {
+    id: "voice-nov-1",
+    subject: "案内・対応への安心感",
+    area: "二戸市",
+    customerLabel: "岩手県二戸市在住",
+    body: "インターネット保険と違って、ちゃんと案内や対応をしてくれるので心強いです。安心しました。",
+    publishedMonth: "2026-11",
+  },
+  {
+    id: "voice-nov-2",
+    subject: "等級・ロードサービスと事故連絡シール",
+    area: "久慈市",
+    customerLabel: "岩手県久慈市在住",
+    body: "アプリからの簡単診断で保険料割引もあるようだけど、地道に等級をあげていきますね。ロードサービスについても、以前使わせてもらって、タクシー代もでたし。SOMPOあんしん事故連絡のシールを車に貼っておきますね。",
+    publishedMonth: "2026-11",
+  },
+  {
+    id: "voice-nov-3",
+    subject: "対面での保険契約の安心",
+    area: "洋野町",
+    customerLabel: "岩手県洋野町在住",
+    body: "早めに手続きをしていないと安心できなくて、会って保険契約をできるのもとっても安心できるから、何かあったら電話するからよろしくお願いします。",
+    publishedMonth: "2026-11",
+  },
+  {
+    id: "voice-nov-4",
+    subject: "対面加入とロードサービス",
+    area: "久慈市",
+    customerLabel: "岩手県久慈市在住",
+    body: "やっぱり会って話して保険加入手続きがしたいです。保険料が高いのは仕方ないし、入っていないと何かあったら大変。ロードーサービス、これはいいね。",
+    publishedMonth: "2026-11",
+  },
   // --- 2026年10月 ---
   {
     id: "voice-oct-1",
