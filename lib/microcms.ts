@@ -111,3 +111,32 @@ export async function getDayoriDetail(contentId: string): Promise<DayoriItem | n
     return null;
   }
 }
+
+/** 記事本文HTMLから先頭の <img> の src URL を抽出する */
+export function extractFirstImageUrl(html?: string): string | null {
+  if (!html) return null;
+  const match = html.match(/<img\b[^>]*\bsrc=["']([^"']+)["'][^>]*>/i);
+  if (!match?.[1]) return null;
+  return match[1].replace(/&amp;/g, "&").trim() || null;
+}
+
+/** microCMS画像API対応URLならサムネイル用にリサイズ・最適化パラメータを付与する */
+export function getDayoriThumbnailUrl(
+  url: string,
+  width = 640,
+  height = 400
+): string {
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname === "images.microcms-assets.io") {
+      parsed.searchParams.set("w", String(width));
+      parsed.searchParams.set("h", String(height));
+      parsed.searchParams.set("fit", "crop");
+      parsed.searchParams.set("auto", "format");
+      return parsed.toString();
+    }
+    return url;
+  } catch {
+    return url;
+  }
+}
