@@ -19,9 +19,14 @@ export default function FdDeclarationPage() {
           </p>
 
           <section>
-            <h2 className="mb-2 text-lg font-bold text-[#c2185b]">
+            <h2 className="mb-1 text-lg font-bold text-[#c2185b]">
               方針1．お客様の最善の利益の追求
             </h2>
+            <p className="mb-2">
+              <span className="inline-block rounded-full bg-[#fce4ec] px-2.5 py-0.5 text-xs font-medium text-[#c2185b]">
+                「顧客本位の業務運営に関する原則2」
+              </span>
+            </p>
             <p className="leading-relaxed">
               当代理店は、お客さまニーズや意向を的確に踏まえ、質の高いサービスを提供することでお客様満足度を向上させます。また「お客様の声」を積極的に収集しお客さまの信頼の維持・向上に努めます。
             </p>
@@ -32,9 +37,14 @@ export default function FdDeclarationPage() {
           </section>
 
           <section>
-            <h2 className="mb-2 text-lg font-bold text-[#c2185b]">
+            <h2 className="mb-1 text-lg font-bold text-[#c2185b]">
               方針2．利益相反の適切な管理
             </h2>
+            <p className="mb-2">
+              <span className="inline-block rounded-full bg-[#fce4ec] px-2.5 py-0.5 text-xs font-medium text-[#c2185b]">
+                「顧客本位の業務運営に関する原則3」
+              </span>
+            </p>
             <p className="leading-relaxed">
               当代理店は、販売手数料に捉われることなく、お客様の意向を丁寧に確認し、不適切な保険募集が行われないよう管理体制を徹底します。
             </p>
@@ -45,9 +55,14 @@ export default function FdDeclarationPage() {
           </section>
 
           <section>
-            <h2 className="mb-2 text-lg font-bold text-[#c2185b]">
+            <h2 className="mb-1 text-lg font-bold text-[#c2185b]">
               方針3．重要な情報のわかりやすい提供
             </h2>
+            <p className="mb-2">
+              <span className="inline-block rounded-full bg-[#fce4ec] px-2.5 py-0.5 text-xs font-medium text-[#c2185b]">
+                「顧客本位の業務運営に関する原則5」
+              </span>
+            </p>
             <p className="leading-relaxed">
               当代理店は、お客様に商品の内容を正しくご理解いただけるよう、丁寧で分かりやすい説明を行います。特に75歳以上のお客様に対しては、ご家族の同席をお願いするなど、よりきめ細やかな対応を実施します。
             </p>
@@ -58,9 +73,14 @@ export default function FdDeclarationPage() {
           </section>
 
           <section>
-            <h2 className="mb-2 text-lg font-bold text-[#c2185b]">
+            <h2 className="mb-1 text-lg font-bold text-[#c2185b]">
               方針4．お客様にふさわしいサービスの提供
             </h2>
+            <p className="mb-2">
+              <span className="inline-block rounded-full bg-[#fce4ec] px-2.5 py-0.5 text-xs font-medium text-[#c2185b]">
+                「顧客本位の業務運営に関する原則6」
+              </span>
+            </p>
             <p className="leading-relaxed">
               当代理店は、お客様を取り巻くリスクやライフ状況に沿った最適な保険商品・サービスを提供します。また、日々の業務を通じて「お客様の声」を積極的に収集し、サービスの改善に努めます。
             </p>
@@ -71,9 +91,14 @@ export default function FdDeclarationPage() {
           </section>
 
           <section>
-            <h2 className="mb-2 text-lg font-bold text-[#c2185b]">
+            <h2 className="mb-1 text-lg font-bold text-[#c2185b]">
               方針5．従業員への適切な動機付け
             </h2>
+            <p className="mb-2">
+              <span className="inline-block rounded-full bg-[#fce4ec] px-2.5 py-0.5 text-xs font-medium text-[#c2185b]">
+                「顧客本位の業務運営に関する原則7」
+              </span>
+            </p>
             <p className="leading-relaxed">
               当代理店は、すべての従業員が保険のエキスパートとして成長し、常にお客様本位の行動がとれるよう、継続的な教育・研修を実施し、適切な動機付けを行います。
             </p>
